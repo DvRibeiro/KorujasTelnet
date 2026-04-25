@@ -1,0 +1,5 @@
+ansicon==1.89.0
+blessed==1.38.0
+jinxed==1.4.0
+telnetlib3==4.0.2
+wcwidth==0.6.0
